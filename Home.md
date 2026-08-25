@@ -331,6 +331,11 @@ The application works as a background digital assistant, continuously organizing
 * Logs now write to per-user %LOCALAPPDATA% instead of install folder
 * Installer switched to per-user install (no admin/UAC prompt required)
 
+**Version 1.0.2 (Released)**
+* Fixed database OperationalError on launch (unable to open database file)
+* Database now stores in per-user %LOCALAPPDATA% instead of install folder
+* Consistent per-user storage now applied across logs, config, and database
+
 **🔜 Version 1.1.0**
 * Smarter classification
 * Multi-folder monitoring
