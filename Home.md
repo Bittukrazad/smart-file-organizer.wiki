@@ -320,23 +320,20 @@ The application works as a background digital assistant, continuously organizing
 🗺️ `Roadmap`
 
 **Version 1.0.0 (Released)**
-
 * Core engine
-
 * UI & analytics
-
 * Installer
-
 * Auto-update
-
 * Portable build
 
+**Version 1.0.1 (Released)**
+* Fixed installer PermissionError on non-admin systems
+* Logs now write to per-user %LOCALAPPDATA% instead of install folder
+* Installer switched to per-user install (no admin/UAC prompt required)
+
 **🔜 Version 1.1.0**
-
 * Smarter classification
-
 * Multi-folder monitoring
-
 * Performance optimizations
 
 **🔮 Future**
